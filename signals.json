@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "regime": "UP \u2705 (trades allowed)",
   "regime_up": true,
   "positions_held": 0,
@@ -15,6 +15,6 @@
   },
   "overlay": "NIFTYBEES",
   "nifty": 25963.3,
-  "nifty_200dma": 24007.0,
+  "nifty_200dma": 24008.4,
   "commentary": "Market uptrend mein hai (Nifty 200-DMA se +8.1%) par aaj koi naya qualifying setup nahi \u2014 0 position hold karo. Naye signal ka intezaar; force karke trade mat dhoondo."
 }
