@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "regime": "UP \u2705 (trades allowed)",
   "regime_up": true,
   "positions_held": 0,
@@ -14,7 +14,7 @@
     "note": "Jab agla stock BUY signal aaye, utna NIFTYBEES bech ke stock kharidna."
   },
   "overlay": "NIFTYBEES",
-  "nifty": 25660.2,
-  "nifty_200dma": 24011.2,
-  "commentary": "Market uptrend mein hai (Nifty 200-DMA se +6.9%) par aaj koi naya qualifying setup nahi \u2014 0 position hold karo. Naye signal ka intezaar; force karke trade mat dhoondo."
+  "nifty": 25728.6,
+  "nifty_200dma": 24012.7,
+  "commentary": "Market uptrend mein hai (Nifty 200-DMA se +7.1%) par aaj koi naya qualifying setup nahi \u2014 0 position hold karo. Naye signal ka intezaar; force karke trade mat dhoondo."
 }
