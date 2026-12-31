@@ -1,20 +1,30 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "regime": "UP \u2705 (trades allowed)",
   "regime_up": true,
   "positions_held": 0,
   "free_slots": 5,
-  "buys": [],
+  "buys": [
+    {
+      "symbol": "KOTAKBANK",
+      "price": 521.7,
+      "shares": 10,
+      "stop": 487.49,
+      "value": 5217.0,
+      "momentum_6m": 33.2,
+      "pct_from_52wh": -1.6
+    }
+  ],
   "sells": [],
   "idle_cash": 50000.0,
-  "cash_after_buys": 50000.0,
+  "cash_after_buys": 44783.0,
   "cash_action": {
     "where": "NIFTYBEES (Nifty 50 ETF)",
     "why": "Market UP hai \u2014 idle cash ETF mein rakho taaki market ke saath badhe (overlay).",
     "note": "Jab agla stock BUY signal aaye, utna NIFTYBEES bech ke stock kharidna."
   },
   "overlay": "NIFTYBEES",
-  "nifty": 25078.7,
-  "nifty_200dma": 24027.0,
-  "commentary": "Market uptrend mein hai (Nifty 200-DMA se +4.4%) par aaj koi naya qualifying setup nahi \u2014 0 position hold karo. Naye signal ka intezaar; force karke trade mat dhoondo."
+  "nifty": 25309.9,
+  "nifty_200dma": 24033.4,
+  "commentary": "Market uptrend mein hai (Nifty 200-DMA se +5.3%). Aaj 1 naya momentum leader signal mein aaya: KOTAKBANK. Ye 52-week high ke paas, top-quartile momentum wale stocks hain. Stop-loss zaroor lagao jaisa signal mein diya hai \u2014 risk har trade pe sirf 0.75% rakha gaya hai."
 }
